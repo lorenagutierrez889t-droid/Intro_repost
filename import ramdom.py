@@ -1,5 +1,5 @@
-import ramdom
+import random
 
-numero = random.randit(1,5000)
-
-print(numero)
+for i in range(5):
+    numero = random.randint(1,5000)
+    print(numero)
